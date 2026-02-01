@@ -13,7 +13,8 @@ I will use my own Raspberry pi 4B board.
 Buildroot
 # Previously Discussed Content
 
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+I will not use any modules from previous assignments like aesdsocket or aesdchar.
+
 # New Content
 
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
